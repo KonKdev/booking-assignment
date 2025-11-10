@@ -1,0 +1,24 @@
+/* src/App.css */
+
+
+.react-datepicker-popper {
+    z-index: 2147483647 !important; 
+}
+.react-datepicker__portal {
+    z-index: 2147483647 !important; 
+}
+
+/* --- GLOBAL STYLING ΓΙΑ ΠΙΟ ΕΠΑΓΓΕΛΜΑΤΙΚΗ ΕΜΦΑΝΙΣΗ --- */
+
+
+body {
+    background-color: #f8f9fa; /* Light Gray - το standard background του Bootstrap */
+    padding: 20px 0; /* Δίνει λίγο χώρο στην κορυφή και κάτω */
+}
+
+
+.app-header {
+    margin-bottom: 1.5rem;
+    font-weight: 300; /* Λεπτότερη γραμματοσειρά για μοντέρνα αίσθηση */
+    color: #343a40; /* Σκούρο γκρι */
+}

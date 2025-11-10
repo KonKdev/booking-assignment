@@ -1,0 +1,14 @@
+/* src/components/ReservationList.css */
+
+.reservation-list-container {
+    display: grid;
+    gap: 15px; /* Απόσταση μεταξύ των καρτών */
+}
+
+.no-bookings {
+    text-align: center;
+    color: #6c757d;
+    padding: 20px;
+    border: 1px dashed #ced4da;
+    border-radius: 4px;
+}

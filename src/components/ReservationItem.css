@@ -1,0 +1,76 @@
+/* src/components/ReservationItem.css */
+
+.reservation-list-container {
+    display: grid;
+    gap: 15px; /* Απόσταση μεταξύ των καρτών */
+}
+
+.reservation-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border: 1px solid #e9ecef;
+    border-left: 5px solid #007bff; /* Μπλε γραμμή για έμφαση */
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    background-color: #fff;
+}
+
+.item-details {
+    flex-grow: 1;
+}
+
+.item-name {
+    margin-bottom: 5px;
+    color: #343a40;
+    font-size: 1.1rem;
+}
+
+.item-email {
+    font-size: 0.9rem;
+    color: #6c757d;
+    margin-bottom: 10px;
+    word-break: break-all; /* Χρήσιμο για κινητά */
+}
+
+.item-dates {
+    font-size: 0.9rem;
+    display: flex;
+    flex-direction: column; /* Στοίχιση ημερομηνιών σε στήλη σε κινητά */
+    gap: 5px;
+    margin-bottom: 10px;
+}
+
+.item-nights {
+    font-size: 0.9rem;
+    color: #28a745; /* Πράσινο για τις νύχτες */
+}
+
+.delete-button {
+    background-color: #dc3545; /* Κόκκινο για "Cancel" */
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 15px;
+    transition: background-color 0.2s;
+    flex-shrink: 0; /* Δεν συρρικνώνεται το κουμπί */
+}
+
+.delete-button:hover {
+    background-color: #c82333;
+}
+
+/* Προσαρμογή για Μεγάλες Οθόνες (Desktop/Tablet) */
+@media (min-width: 600px) {
+    .item-dates {
+        flex-direction: row; /* Στοίχιση ημερομηνιών στη σειρά σε desktop */
+        gap: 20px;
+    }
+    
+    .reservation-item {
+        align-items: flex-start; /* Ευθυγράμμιση στην κορυφή */
+    }
+}
